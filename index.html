@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketer — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">Your Name</a>
+            <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <nav class="site-nav" id="site-nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1 id="profile-name">Anuj gyawali</h1>
+                <p class="lead">Digital Marketer — SEO, PPC, Content & Social Media</p>
+                <div class="hero-ctas">
+                    <a class="btn" href="#contact">Hire me</a>
+                    <a class="btn btn-outline" href="#portfolio">See work</a>
+                </div>
+            </div>
+        </section>
+
+          <section id="about" class="container about">
+            <h2>About</h2>
+            <p>Short bio: I help brands grow with data-driven marketing, performance ads, and content strategies. Replace this with your own summary.</p>
+            <ul class="profile-list">
+                <li><strong>Role:</strong> Digital Marketer</li>
+                <li><strong>Location:</strong> Your City</li>
+                <li><strong>Email:</strong> <button class="link-like" id="copy-email">you@domain.com</button></li>
+            </ul>
+        </section>
+
+        <section id="services" class="container services">
+            <h2>Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>SEO</h3>
+                    <p>Technical SEO, content optimization, keyword research.</p>
+                </div>
+                <div class="card">
+                    <h3>PPC</h3>
+                    <p>Google Ads, Meta Ads, conversion optimization and tracking.</p>
+                </div>
+                <div class="card">
+                    <h3>Content</h3>
+                    <p>Content strategy, blog planning, and copywriting.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container portfolio">
+            <h2>Portfolio</h2>
+            <div class="grid">
+                <article class="project">
+                    <div class="overlay">
+                        <button class="project-link" data-image="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" data-title="E-commerce SEO" data-desc="Technical SEO and content strategy that increased organic traffic by 42%.">
+                            <img src="https://images.unsplash.com/photo-1525182008055-f88b95ff7980?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=1" alt="E-commerce project">
+                        </button>
+                    </div>
+                    <div class="project-meta">
+                        <h3>E-commerce SEO</h3>
+                        <p>Technical SEO and content strategy — +42% organic traffic</p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="overlay">
+                        <button class="project-link" data-image="https://images.unsplash.com/photo-1508385082359-f2d58b27f9a8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" data-title="Paid Media Campaign" data-desc="Lifecycle PPC campaign with improved ROAS and conversion lift.">
+                            <img src="https://images.unsplash.com/photo-1508385082359-f2d58b27f9a8?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=2" alt="PPC campaign">
+                        </button>
+                    </div>
+                    <div class="project-meta">
+                        <h3>Paid Media Campaign</h3>
+                        <p>Google & Meta campaigns — better ROAS and conversion lift</p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="overlay">
+                        <button class="project-link" data-image="https://images.unsplash.com/photo-1485217988980-11786ced9454?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" data-title="Content Strategy" data-desc="Content framework and editorial calendar that grew sessions and engagement.">
+                            <img src="https://images.unsplash.com/photo-1485217988980-11786ced9454?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=3" alt="Content strategy">
+                        </button>
+                    </div>
+                    <div class="project-meta">
+                        <h3>Content Strategy</h3>
+                        <p>Editorial planning and production — increased sessions & engagement</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Contact</h2>
+            <p>Want to work together? Send a quick message and I will reply within 48 hours.</p>
+            <form id="contact-form">
+                <label>
+                    Name
+                    <input type="text" name="name" id="name" required>
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" id="email" required>
+                </label>
+                <label>
+                    Message
+                    <textarea name="message" id="message" rows="5" required></textarea>
+                </label>
+                <button class="btn" type="submit">Send message</button>
+                <p id="form-status" class="muted" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <small>&copy; <span id="year"></span> Your Name — Digital Marketer</small>
+        </div>
+    </footer>
+
+    <!-- Modal container (hidden until used) -->
+    <div id="modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div style="display:flex;justify-content:flex-end"><button class="close-btn" aria-label="Close">✕</button></div>
+            <div class="modal-body">
+                <img id="modal-image" src="" alt="">
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
